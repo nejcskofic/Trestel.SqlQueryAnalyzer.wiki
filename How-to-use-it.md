@@ -1,5 +1,3 @@
-## How to use it
-
 Analyzer uses support library _Trestel.Database_ which is installed with the same NuGet package as analyzer. You first define database hint attribute for assembly, class or method with design time connection string:
 ```C#
 using Trestel.Database.Design;
